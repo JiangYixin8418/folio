@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>姜艺鑫 · AI 产品经理</title>
-<meta name="description" content="姜艺鑫，清华大学深圳国际研究生院硕士（2027 届），AI 产品经理方向。做过快手快影 AI 封面、韶音新品调研、天风电新研究，独立搭建金融知识库与股市监控两个 Agent。">
+<meta name="description" content="姜艺鑫，清华大学深圳国际研究生院硕士（2027 届），AI 产品经理方向。做过快手快影 AI 封面、韶音新品调研、天风电新研究，独立搭建金融知识库 Agent。">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="姜艺鑫 · AI 产品经理">
 <meta property="og:description" content="姜艺鑫，AI 产品经理方向，2027 届。">
@@ -125,6 +125,8 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 .w-7{grid-column:span 7}
 .w-5{grid-column:span 5}
 .w-12{grid-column:span 12}
+.w-12:not(.wide) .w-desc{max-width:760px}
+.w-12:not(.wide) .shot.kb{max-width:760px}
 .w-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
 .w-index{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--ink-3)}
 .w-kind{font-size:11.5px;padding:5px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent-2);letter-spacing:.02em;white-space:nowrap}
@@ -417,7 +419,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
           <h1 class="reveal">
             <span>姜艺鑫</span>
           </h1>
-          <p class="hero-lead reveal">清华大学深圳国际研究生院硕士（2027 届）。做过快手快影 <span class="nb">AI 封面</span>、韶音新品调研、天风证券电新研究，也自己写了两个在线运行的金融 Agent。</p>
+          <p class="hero-lead reveal">清华大学深圳国际研究生院硕士（2027 届）。做过快手快影 <span class="nb">AI 封面</span>、韶音新品调研、天风证券电新研究，也自己写了一个在线运行的金融知识库 Agent。</p>
           <div class="hero-cta reveal">
             <a class="btn btn-solid" href="#work">查看作品
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
@@ -452,7 +454,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
             <dl>
               <dt>方向</dt><dd>AI 产品经理<small>ToC 与 ToB，偏 AI 应用</small></dd>
               <dt>坐标</dt><dd>深圳 / 北京</dd>
-              <dt>手头</dt><dd>2 个自建 Agent · 1 个飞书机器人</dd>
+              <dt>手头</dt><dd>1 个自建 Agent · 1 个飞书机器人</dd>
             </dl>
             <div class="dossier-foot">
               <span>GitHub</span>
@@ -464,7 +466,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 
       <div class="facts reveal" role="list" aria-label="几个数字">
         <div class="fact" role="listitem"><b>3</b><span>段实习<small>快手 · 韶音 · 天风</small></span></div>
-        <div class="fact" role="listitem"><b>2</b><span>个自建 Agent<small>个人项目 · 在线运行</small></span></div>
+        <div class="fact" role="listitem"><b>1</b><span>个自建 Agent<small>个人项目 · 在线运行</small></span></div>
         <div class="fact" role="listitem"><b>4,300+</b><span>篇文档<small>自建金融知识库</small></span></div>
         <div class="fact" role="listitem"><b>6</b><span>类数据源<small>公告 · 知识星球 · 宏观等</small></span></div>
       </div>
@@ -479,12 +481,12 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
           <p class="sec-tag"><b>01</b>SELECTED WORK</p>
           <h2 class="sec-title">作品</h2>
         </div>
-        <p class="sec-desc">前两个是我自己写的 Agent，可以直接点开用。第三个是快手实习时做的 AI 封面功能。</p>
+        <p class="sec-desc">第一个是我自己写的 Agent，可以直接点开用。第二个是快手实习时做的 AI 封面功能。</p>
       </div>
 
-      <div class="work-grid">
+        <div class="work-grid">
         <!-- 01 金融知识库 -->
-        <a class="wcard w-7 reveal" href="https://47-80-20-130.sslip.io/" target="_blank" rel="noopener noreferrer">
+        <a class="wcard w-12 reveal" href="https://47-80-20-130.sslip.io/" target="_blank" rel="noopener noreferrer">
           <div class="w-top">
             <span class="w-index">01 / AGENT</span>
             <span class="w-kind">个人项目 · 独立完成</span>
@@ -529,49 +531,11 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
           </div>
         </a>
 
-        <!-- 02 股市监控 -->
-        <a class="wcard w-5 reveal" href="https://monitor.ssy01.top/" target="_blank" rel="noopener noreferrer">
-          <div class="w-top">
-            <span class="w-index">02 / AGENT</span>
-            <span class="w-kind">个人项目 · 独立完成</span>
-          </div>
-          <h3 class="w-title">股市监控 Agent</h3>
-          <p class="w-sub">跨市场行情 · 多因子异动信号</p>
-          <p class="w-desc">量价、基本面、期权情绪三类因子标准化后合成信号强度，按强度排序生成看板，定时推送到消息端。期权情绪单独列为一类，不只依赖价格。</p>
-          <div class="w-tags">
-            <span class="tag">多因子信号</span><span class="tag">期权情绪</span><span class="tag">定时推送</span>
-          </div>
-          <div class="shot mon" aria-hidden="true">
-            <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url">monitor.ssy01.top · 异动监控看板</span></div>
-            <div class="mon-body">
-              <div class="mon-top"><span class="mon-label">COMPOSITE SIGNAL</span><span class="mon-score">82<small>/100</small></span></div>
-              <div class="mon-bar"><i></i></div>
-              <div class="mon-rows">
-                <div class="mon-row"><span>量价</span><b class="up">+2.4%</b><em style="--w:86%"></em></div>
-                <div class="mon-row"><span>基本面</span><b>上修</b><em style="--w:62%"></em></div>
-                <div class="mon-row"><span>期权情绪</span><b class="up">偏多</b><em style="--w:74%"></em></div>
-              </div>
-              <div class="mon-foot"><span>量价</span><span>基本面</span><span>期权情绪</span><em>08:30 推送</em></div>
-            </div>
-          </div>
-          <p class="shot-cap">界面示意 · 以在线演示为准</p>
-          <div class="w-foot">
-            <div class="w-metrics">
-              <div><b>3 类</b><span>因子体系</span></div>
-              <div><b>实时</b><span>看板排序</span></div>
-            </div>
-            <span class="w-open">在线演示（需口令）
-              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
-            </span>
-            <span class="w-note">演示口令可来信获取</span>
-          </div>
-        </a>
-
-        <!-- 03 快影 AI 封面 -->
+        <!-- 02 快影 AI 封面 -->
         <div class="wcard w-12 wide reveal">
           <div>
             <div class="w-top">
-              <span class="w-index">03 / FEATURE</span>
+              <span class="w-index">02 / FEATURE</span>
               <span class="w-kind">快手科技 · 实习项目</span>
             </div>
             <h3 class="w-title">快影 AI 智能封面</h3>
@@ -678,7 +642,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
         <div class="about reveal">
           <p>我做过内容侧的 AI 功能、硬件新品上市前的调研，也在券商研究所跟过新能源和锂电产业链：<strong>快手快影的 AI 智能封面</strong>、<strong>韶音 OpenFit Pro 的调研</strong>、<strong>天风证券电新组的研究</strong>。</p>
           <p>在快手，我先用封面操作埋点确认「加文字」是创作者最卡的一步，再把高播放封面拆成 few-shot 示例库，设计视频理解、检索增强、文案生成、校验兜底四步链路，并补了 bad case 分类和失败降级。</p>
-          <p>工作之外，我用 Claude Code 和 Codex 独立写了两个在线运行的金融 Agent：一个把六类金融数据做成带引用的研究工作台，一个用量价、基本面和期权情绪做异动监控。两个都能直接打开用，后端、部署和定时任务都是自己弄的。</p>
+          <p>工作之外，我用 Claude Code 和 Codex 独立写了一个在线运行的金融知识库 Agent：把六类金融数据做成带引用的研究工作台，后端、部署和定时任务都是自己弄的。</p>
         </div>
 
         <aside class="kit reveal" aria-label="工具箱">
@@ -687,7 +651,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
             <dt>产品</dt><dd>需求洞察 / 指标体系 / 评测与 bad case / 交互与兜底</dd>
             <dt>AI</dt><dd>RAG / 混合检索 / Prompt 工程 / Agent 工作流</dd>
             <dt>工程</dt><dd>Python / Linux 部署 / 定时任务<br>Claude Code · Codex</dd>
-            <dt>金融</dt><dd>多因子信号 / 期权情绪 / 研报与产业链研究</dd>
+            <dt>金融</dt><dd>研报与产业链研究 / 行业跟踪</dd>
           </dl>
         </aside>
       </div>
