@@ -9,8 +9,20 @@
 <meta property="og:title" content="姜艺鑫 · AI 产品经理">
 <meta property="og:description" content="姜艺鑫，AI 产品经理方向，2027 届。">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://jiangyixin8418.github.io/folio/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23BF4F2C'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='29' font-weight='700' fill='%23FBF8F1' text-anchor='middle'%3EJY%3C/text%3E%3C/svg%3E">
-<script>document.documentElement.classList.add('js');</script>
+<script>
+document.documentElement.classList.add('js');
+(function () {
+  try {
+    var t = localStorage.getItem('jy-theme');
+    if (t !== 'dark' && t !== 'light') {
+      t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
 <style>
 :root{
   --paper:#F3EEE4; --paper-2:#EAE3D4; --card:#FBF8F1;
@@ -122,11 +134,7 @@ section{padding:104px 0 0}
 .work-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:26px}
 .wcard{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;text-decoration:none;color:inherit;transition:transform .35s cubic-bezier(.22,.61,.36,1),border-color .3s,box-shadow .35s}
 a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:var(--shadow)}
-.w-7{grid-column:span 7}
-.w-5{grid-column:span 5}
 .w-12{grid-column:span 12}
-.w-12:not(.wide) .w-desc{max-width:760px}
-.w-12:not(.wide) .shot.kb{max-width:760px}
 .w-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
 .w-index{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--ink-3)}
 .w-kind{font-size:11.5px;padding:5px 11px;border-radius:999px;background:var(--accent-soft);color:var(--accent-2);letter-spacing:.02em;white-space:nowrap}
@@ -170,27 +178,10 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 .kb-rule{margin-top:auto;font-size:9px;color:var(--ink-3);font-family:var(--mono);display:flex;align-items:center;gap:6px}
 .kb-rule::before{content:"";width:14px;height:1px;background:var(--accent)}
 
-.mon-body{padding:14px 16px 12px}
-.mon-top{display:flex;align-items:baseline;justify-content:space-between}
-.mon-label{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--ink-3)}
-.mon-score{font-family:var(--serif);font-size:1.55rem;font-weight:700;line-height:1;color:var(--ink)}
-.mon-score small{font-family:var(--mono);font-size:9px;color:var(--ink-3);font-weight:400;margin-left:2px}
-.mon-bar{height:6px;border-radius:3px;background:var(--line);margin-top:10px;overflow:hidden}
-.mon-bar i{display:block;height:100%;width:82%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
-.mon-rows{margin-top:12px;display:flex;flex-direction:column}
-.mon-row{display:grid;grid-template-columns:54px 46px 1fr;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:10px;color:var(--ink-2)}
-.mon-row b{font-family:var(--mono);font-size:9.5px;font-weight:600;color:var(--ink)}
-.mon-row b.up{color:var(--up)}
-.mon-row b.down{color:var(--down)}
-.mon-row em{height:4px;border-radius:2px;background:var(--line);position:relative;display:block;overflow:hidden}
-.mon-row em::after{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--w,60%);background:var(--sage);border-radius:2px}
-.mon-row:first-child em::after{background:var(--accent)}
-.mon-foot{margin-top:10px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.mon-foot span{font-size:8.5px;color:var(--ink-3);border:1px solid var(--line);padding:2px 7px;border-radius:999px}
-.mon-foot em{margin-left:auto;font-style:normal;font-family:var(--mono);font-size:8.5px;color:var(--ink-3)}
-.shot-cap{margin-top:10px;font-size:11px;color:var(--ink-3);font-family:var(--mono);letter-spacing:.02em}
+.w-stack{margin-top:14px;font-family:var(--mono);font-size:11px;line-height:1.75;letter-spacing:.01em;color:var(--ink-3)}
 
 .wcard.wide{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+.wcard.wide .shot{margin-top:0}
 .flow{border-left:1px solid var(--line);padding-left:6px;display:flex;flex-direction:column}
 .fstep{position:relative;display:grid;grid-template-columns:34px 1fr;gap:14px;padding:12px 0 12px 6px}
 .fstep+.fstep{border-top:1px dashed var(--line)}
@@ -206,10 +197,6 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 .more-item p{font-size:13px;color:var(--ink-2);line-height:1.75;margin-top:5px}
 
 /* ---------- experience ---------- */
-.xp-wrap{display:block}
-.xp-aside{position:sticky;top:104px}
-.xp-aside .quote{font-family:var(--serif);font-size:clamp(1.4rem,2.2vw,1.85rem);line-height:1.6;color:var(--ink);border-left:3px solid var(--accent);padding-left:20px;font-weight:600}
-.xp-aside .note{margin-top:18px;font-size:13.5px;line-height:1.85;color:var(--ink-2);padding-left:23px}
 .xp-list{}
 .xp-item{padding:28px 0;border-bottom:1px solid var(--line)}
 .xp-item:first-child{padding-top:4px}
@@ -232,10 +219,6 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 .kit dl{display:grid;grid-template-columns:52px 1fr;gap:15px 14px;padding-top:18px}
 .kit dt{font-size:12.5px;color:var(--ink-3);padding-top:2px}
 .kit dd{font-size:13.5px;line-height:1.75;color:var(--ink)}
-.extras{margin-top:54px;border-top:1px solid var(--line);padding-top:8px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
-.extra{display:flex;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line);font-size:13.5px;color:var(--ink-2);line-height:1.75}
-.extra::before{content:"—";color:var(--accent);flex-shrink:0}
-.extra b{color:var(--ink);font-weight:600}
 
 /* ---------- contact ---------- */
 .contact-band{margin-top:108px;background:var(--band-bg);color:var(--band-ink);border-radius:32px;padding:76px 62px 36px;position:relative;overflow:hidden}
@@ -265,19 +248,20 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 @media (max-width:1040px){
   .hero-grid{grid-template-columns:1fr;gap:48px}
   .hero-side{max-width:520px}
-  .xp-wrap{grid-template-columns:1fr;gap:32px}
-  .xp-aside{position:static}
   .about-grid{grid-template-columns:1fr;gap:40px}
 }
 @media (max-width:900px){
-  .w-7,.w-5{grid-column:span 12}
   .wcard.wide{grid-template-columns:1fr;gap:26px}
   .flow{border-left:0;padding-left:0}
   .sec-head{flex-direction:column;align-items:flex-start;gap:16px}
   .sec-desc{max-width:520px}
 }
 @media (max-width:720px){
-  .nav-links{display:none}
+  .nav{gap:10px}
+  .nav-links{gap:0}
+  .nav-links a{padding:7px 8px;font-size:12.5px}
+  .nav-links a i{display:none}
+  .brand{gap:8px}
   .brand-sub{display:none}
   .hero{padding-top:56px}
   section{padding-top:84px}
@@ -289,18 +273,17 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
   .more{grid-template-columns:1fr}
   .more-item{padding:20px 0 6px}
   .more-item+.more-item{border-left:0;padding-left:0;border-top:1px solid var(--line)}
-  .extras{grid-template-columns:1fr}
   .contact-band{padding:52px 26px 28px;border-radius:24px;margin-top:84px}
   .kb-body{grid-template-columns:96px 1fr}
   .wcard{padding:24px 22px}
 }
 @media (max-width:480px){
   .wrap{width:calc(100% - 36px)}
+  .brand-name{display:none}
   .dossier{padding:22px 20px 18px}
   .dossier dl{grid-template-columns:52px 1fr;row-gap:11px}
   .kb-body{grid-template-columns:1fr}
   .kb-side{display:none}
-  .mon-row{grid-template-columns:50px 42px 1fr}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -312,7 +295,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
   :root{--paper:#fff;--paper-2:#f4f1ea;--card:#fff;--ink:#15130f;--ink-2:#3d3932;--ink-3:#6f695d;--line:#d9d4c8;--line-strong:#b8b2a3;--accent:#b5442a;--accent-2:#8f341e;--accent-soft:#f6ebe5;--shadow:none;--glass:#fff;--kb-blue:#1d4ed8}
   html{scroll-behavior:auto}
   body{background:#fff}
-  body::before,.ripple,.cb-ripple,.toast,.site-head,.hero-cta,.icon-btn,.w-open,.w-note,.shot-cap{display:none!important}
+  body::before,.ripple,.cb-ripple,.toast,.site-head,.hero-cta,.icon-btn,.w-open,.w-note{display:none!important}
   .wrap{width:100%}
   .js .reveal{opacity:1!important;transform:none!important}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -342,6 +325,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
   .w-sub,.w-index,.w-kind,.tag{font-size:7.5pt}
   .w-top{margin-bottom:8px}
   .w-tags{margin-top:8px;gap:4px}
+  .w-stack{font-size:7pt;margin-top:5px}
   .w-foot{padding-top:10px;margin-top:8px}
   .w-metrics b{font-size:10.5pt}
   .w-metrics span{font-size:7pt}
@@ -357,10 +341,6 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
   .more-item{padding:10px 14px 2px 0}
   .more-item h4{font-size:10.5pt}
   .more-item p{font-size:8.3pt}
-  .xp-wrap{grid-template-columns:1fr;gap:10px}
-  .xp-aside{position:static}
-  .xp-aside .quote{font-size:13pt;padding-left:12px}
-  .xp-aside .note{display:none}
   .xp-item{padding:11px 0;break-inside:avoid}
   .xp-org{font-size:12pt}
   .xp-title,.xp-desc{font-size:8.8pt}
@@ -372,8 +352,6 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
   .kit{padding:14px 16px;break-inside:avoid}
   .kit h4,.kit dt,.kit dd{font-size:8pt}
   .kit dl{gap:6px 8px;padding-top:8px}
-  .extras{margin-top:14px;padding-top:2px;gap:0 24px}
-  .extra{font-size:8.5pt;padding:7px 0}
   .contact-band{margin-top:20px;padding:22px 26px 14px;border-radius:12px;break-inside:avoid}
   .cb-tag{font-size:7.5pt}
   .cb-title{font-size:18pt;margin-top:8px}
@@ -486,16 +464,29 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 
         <div class="work-grid">
         <!-- 01 金融知识库 -->
-        <a class="wcard w-12 reveal" href="https://47-80-20-130.sslip.io/" target="_blank" rel="noopener noreferrer">
-          <div class="w-top">
-            <span class="w-index">01 / AGENT</span>
-            <span class="w-kind">个人项目 · 独立完成</span>
-          </div>
-          <h3 class="w-title">金融知识库 · 研究工作台</h3>
-          <p class="w-sub">公告 · 知识星球 · 宏观 · 行业 · 指数 · 衍生品</p>
-          <p class="w-desc">公告、知识星球、宏观、行业、指数、衍生品六类数据入库，检索用向量加 BM25 混合召回，重排序分数低于阈值就直接拒答。页面分知识库、问答研究、今日快照、行情图表、实时盯盘五个模块。</p>
-          <div class="w-tags">
-            <span class="tag">混合检索</span><span class="tag">重排序</span><span class="tag">无依据拒答</span><span class="tag">数据管线</span>
+        <a class="wcard w-12 wide reveal" href="https://47-80-20-130.sslip.io/" target="_blank" rel="noopener noreferrer">
+          <div>
+            <div class="w-top">
+              <span class="w-index">01 / AGENT</span>
+              <span class="w-kind">自建项目 · 在线运行</span>
+            </div>
+            <h3 class="w-title">金融知识库 · 研究工作台</h3>
+            <p class="w-sub">公告 · 知识星球 · 宏观 · 行业 · 指数 · 衍生品</p>
+            <p class="w-desc">公告、知识星球、宏观、行业、指数、衍生品六类数据入库，检索用向量加 BM25 混合召回，重排序分数低于阈值就直接拒答。页面分知识库、问答研究、今日快照、行情图表、实时盯盘五个模块。</p>
+            <div class="w-tags">
+              <span class="tag">混合检索</span><span class="tag">重排序</span><span class="tag">无依据拒答</span><span class="tag">数据管线</span>
+            </div>
+            <p class="w-stack">Python · FastAPI · SQLite · 向量 + BM25 + RRF · 重排 · SSE 流式 · systemd 部署</p>
+            <div class="w-foot">
+              <div class="w-metrics">
+                <div><b>4,300+</b><span>篇文档</span></div>
+                <div><b>9,000+</b><span>切片</span></div>
+                <div><b>6 类</b><span>数据源</span></div>
+              </div>
+              <span class="w-open">在线演示
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
           </div>
           <div class="shot kb" aria-hidden="true">
             <div class="shot-bar"><i></i><i></i><i></i><span class="shot-url">47-80-20-130.sslip.io · 金融知识库 · 研究工作台</span></div>
@@ -519,16 +510,6 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
               </div>
             </div>
           </div>
-          <div class="w-foot">
-            <div class="w-metrics">
-              <div><b>4,300+</b><span>篇文档</span></div>
-              <div><b>9,000+</b><span>切片</span></div>
-              <div><b>6 类</b><span>数据源</span></div>
-            </div>
-            <span class="w-open">在线演示
-              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
-            </span>
-          </div>
         </a>
 
         <!-- 02 快影 AI 封面 -->
@@ -540,7 +521,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
             </div>
             <h3 class="w-title">快影 AI 智能封面</h3>
             <p class="w-sub">短视频封面文案生成 · AI 产品经理（实习）</p>
-            <p class="w-desc">创作者不知道封面该写什么，自己写的质量也参差不齐。先看封面操作埋点，确认「加文字」是创作时最常做的动作；再把高播放封面按话题、情绪、句式、信息密度拆开，做成 few-shot 示例库；然后设计四步生成链路、bad case 分类和失败降级。上线后护栏指标没有显著变差。</p>
+            <p class="w-desc">创作者不知道封面该写什么，自己写的质量也参差不齐。先看封面操作埋点，确认「加文字」是创作时最常做的动作；再把高播放封面按话题、情绪、句式、信息密度拆开，做成 few-shot 示例库；然后设计四步生成链路、bad case 分类和失败降级。功能已随快影版本上线。</p>
             <div class="w-tags">
               <span class="tag">视频理解</span><span class="tag">RAG</span><span class="tag">Prompt 工程</span><span class="tag">指标与兜底</span>
             </div>
@@ -548,7 +529,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
               <div class="w-metrics">
                 <div><b>3 条</b><span>候选文案</span></div>
                 <div><b>4 类</b><span>bad case 分类</span></div>
-                <div><b>0</b><span>护栏负向</span></div>
+                <div><b>已上线</b><span>随快影版本发布</span></div>
               </div>
             </div>
           </div>
@@ -635,14 +616,14 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
           <p class="sec-tag"><b>03</b>ABOUT</p>
           <h2 class="sec-title">关于我</h2>
         </div>
-        <p class="sec-desc">经历、教育背景，以及平时用的工具。</p>
+        <p class="sec-desc">我做过什么、怎么做事，以及平时用的工具。</p>
       </div>
 
       <div class="about-grid">
         <div class="about reveal">
           <p>我做过内容侧的 AI 功能、硬件新品上市前的调研，也在券商研究所跟过新能源和锂电产业链：<strong>快手快影的 AI 智能封面</strong>、<strong>韶音 OpenFit Pro 的调研</strong>、<strong>天风证券电新组的研究</strong>。</p>
           <p>在快手，我先用封面操作埋点确认「加文字」是创作者最卡的一步，再把高播放封面拆成 few-shot 示例库，设计视频理解、检索增强、文案生成、校验兜底四步链路，并补了 bad case 分类和失败降级。</p>
-          <p>工作之外，我用 Claude Code 和 Codex 独立写了一个在线运行的金融知识库 Agent：把六类金融数据做成带引用的研究工作台，后端、部署和定时任务都是自己弄的。</p>
+          <p>工作之外，我用 Claude Code 和 Codex 搭了一个在线运行的金融知识库 Agent：把六类金融数据做成带引用的研究工作台，后端、部署和定时更新都自己配。</p>
         </div>
 
         <aside class="kit reveal" aria-label="工具箱">
@@ -650,7 +631,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
           <dl>
             <dt>产品</dt><dd>需求洞察 / 指标体系 / 评测与 bad case / 交互与兜底</dd>
             <dt>AI</dt><dd>RAG / 混合检索 / Prompt 工程 / Agent 工作流</dd>
-            <dt>工程</dt><dd>Python / Linux 部署 / 定时任务<br>Claude Code · Codex</dd>
+            <dt>工程</dt><dd>Python / FastAPI / SQLite / Linux 部署<br>Claude Code · Codex</dd>
             <dt>金融</dt><dd>研报与产业链研究 / 行业跟踪</dd>
           </dl>
         </aside>
@@ -685,7 +666,7 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
         </div>
         <div class="cb-foot">
           <span>© <span id="year">2026</span> 姜艺鑫 · 深圳 / 北京</span>
-          <span>用 HTML 手写，托管在 GitHub Pages</span>
+          <span>纯 HTML / CSS / JS · <a href="https://github.com/JiangYixin8418/folio" target="_blank" rel="noopener noreferrer">源码</a> · GitHub Pages</span>
           <a href="#top">回到顶部 ↑</a>
         </div>
       </div>
@@ -699,9 +680,6 @@ a.wcard:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:v
 (function () {
   var root = document.documentElement;
   var themeBtn = document.getElementById('themeBtn');
-  var saved = null;
-  try { saved = localStorage.getItem('jy-theme'); } catch (e) {}
-  if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
       var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
